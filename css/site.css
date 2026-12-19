@@ -993,3 +993,119 @@ textarea.input{min-height:86px;resize:vertical}
 .js .mood-card[data-reveal].is-in,.js .route-card[data-reveal].is-in{opacity:1;transform:none;will-change:auto}
 .mood-card[data-reveal].is-in:hover{transform:translateY(-5px);transition-delay:0s,0s,0s,0s,0s}
 .route-card[data-reveal].is-in:hover{transform:translateY(-4px);transition-delay:0s,0s,0s,0s,0s}
+
+/* skin: cultura-tela */
+/* CULTURA TELA — «Афиша»: газетные линейки, квадратные формы, контрастный шрифт */
+body.site-cultura-tela{--radius:3px;--accent-deep:#933C4D;--line-strong:#D4B8AE}
+
+/* шапка */
+body.site-cultura-tela .site-header.is-scrolled{background:rgba(251,242,239,.95);box-shadow:0 1.5px 0 var(--ink)}
+body.site-cultura-tela .nav a{border-radius:0;padding:8px 10px}
+body.site-cultura-tela .nav a::after{left:10px;right:10px;bottom:2px;width:auto;height:1.5px;border-radius:0;background:var(--accent-deep);transform:scaleX(0);transform-origin:left}
+body.site-cultura-tela .nav a:hover{background:none;color:var(--accent-deep)}
+body.site-cultura-tela .nav a:hover::after{transform:scaleX(1)}
+body.site-cultura-tela .btn{border-radius:2px}
+body.site-cultura-tela .btn-ico{border-radius:2px}
+
+/* нумерация секций */
+body.site-cultura-tela main#main{counter-reset:sec}
+body.site-cultura-tela .section{counter-increment:sec}
+body.site-cultura-tela .section + .section{border-top:1.5px solid var(--ink)}
+body.site-cultura-tela .eyebrow{letter-spacing:.28em;color:var(--ink)}
+body.site-cultura-tela .eyebrow::before{width:42px;height:2px;background:var(--accent-deep);opacity:1}
+body.site-cultura-tela .section .eyebrow::after{content:"/ " counter(sec,decimal-leading-zero);color:var(--accent-deep);letter-spacing:.14em}
+body.site-cultura-tela .section-title{font-family:var(--font-display);font-weight:400;font-size:clamp(2.3rem,5vw,4.35rem);line-height:.97;letter-spacing:-.005em}
+body.site-cultura-tela .section-title em{font-style:normal;color:var(--accent-deep);font-family:var(--font-script);font-size:1.16em;line-height:.8}
+
+/* герой-афиша: квадратные фото с офсетной обводкой */
+body.site-cultura-tela .hero--bold .hv-main{border-radius:2px;box-shadow:14px 14px 0 0 var(--accent-soft),14px 14px 0 2px var(--ink)}
+body.site-cultura-tela .hero--bold .hv-sm-1{border-radius:2px;border:4px solid var(--surface);box-shadow:8px 8px 0 0 var(--accent-soft)}
+body.site-cultura-tela .hero--bold .hv-sm-2{border:2px solid var(--ink)}
+body.site-cultura-tela .hero--bold .hv-badge{border-radius:2px}
+
+/* бегущая строка — афишная лента в линейках */
+body.site-cultura-tela .marquee{padding:14px 0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+body.site-cultura-tela .mq-row + .mq-row{margin-top:2px}
+body.site-cultura-tela .mq-t{font-family:var(--font-display);font-weight:400;font-size:clamp(2rem,4.2vw,3.8rem);letter-spacing:0}
+body.site-cultura-tela .mq-t--it{font-family:var(--font-script);font-style:normal;color:var(--accent-deep);font-size:1.12em}
+body.site-cultura-tela .mq-t--out{color:transparent;-webkit-text-stroke:1px var(--ink);opacity:.85}
+body.site-cultura-tela .mq-t--caps{font-size:clamp(.85rem,1.4vw,1.15rem);letter-spacing:.28em}
+body.site-cultura-tela .mq-chip{width:clamp(48px,5.2vw,80px);aspect-ratio:4/5;border:2px solid var(--ink);border-radius:2px;box-shadow:4px 4px 0 var(--accent-soft);transform:rotate(0)}
+body.site-cultura-tela .mq-row:hover .mq-chip{transform:translateY(-3px)}
+body.site-cultura-tela .mq-star{color:var(--accent-deep);animation-duration:13s}
+
+/* о студии */
+body.site-cultura-tela .am-main img{border-radius:2px}
+body.site-cultura-tela .am-tag{border-radius:2px}
+body.site-cultura-tela .stat-strip{border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+
+/* услуги — «афиша» с рамкой */
+body.site-cultura-tela .tab{padding:10px 16px;border:1.5px solid var(--ink);border-radius:0;background:transparent;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+body.site-cultura-tela .tab:hover{border-color:var(--ink);color:var(--accent-deep);transform:none;background:var(--blush)}
+body.site-cultura-tela .tab.is-active{background:var(--ink);border-color:var(--ink);color:#FBF2EF}
+body.site-cultura-tela .price-panel.is-active{display:block;background:#FFFAF8;border:1.5px solid var(--ink);padding:6px clamp(16px,2.2vw,30px)}
+body.site-cultura-tela .price-row{padding:13px 2px;border-bottom:1px solid var(--line-strong)}
+body.site-cultura-tela .price-row:hover{padding-left:6px;color:var(--accent-deep)}
+body.site-cultura-tela .pr-lead{border-bottom:0;position:static}
+body.site-cultura-tela .pr-price{font-family:var(--font-display);font-size:19px;font-weight:400}
+
+/* калькулятор / визит — тёмная афишная полоса */
+body.site-cultura-tela .calc-section{background:var(--deep);color:#FBE9E4}
+body.site-cultura-tela .calc-section .section-title{color:#FBE9E4}
+body.site-cultura-tela .calc-section .eyebrow{color:#F2B5BB}
+body.site-cultura-tela .calc-section .eyebrow::after{color:#F2B5BB}
+body.site-cultura-tela .calc-section .section-lead{color:rgba(251,233,228,.68)}
+body.site-cultura-tela .calc-item{border-radius:2px;border:1px solid rgba(251,233,228,.2);background:rgba(251,233,228,.045);color:#FBE9E4}
+body.site-cultura-tela .calc-item:hover{border-color:#F2B5BB;transform:translateX(3px)}
+body.site-cultura-tela .calc-item:has(input:checked){background:rgba(208,127,136,.22);border-color:#F2B5BB;color:#fff}
+body.site-cultura-tela .ci-box{border-radius:2px;background:transparent;border-color:rgba(251,233,228,.4)}
+body.site-cultura-tela .calc-item input:checked ~ .ci-box{background:#F2B5BB;border-color:#F2B5BB}
+body.site-cultura-tela .calc-item input:checked ~ .ci-box svg{color:var(--deep)}
+body.site-cultura-tela .ci-price{color:#F2B5BB;font-family:var(--font-display);font-weight:400;font-size:19px}
+body.site-cultura-tela .calc-card{background:#3C1F26;border:1px solid rgba(251,233,228,.22);border-radius:2px;box-shadow:0 44px 80px -46px rgba(0,0,0,.9)}
+
+/* галерея — газетные фото с подписями */
+body.site-cultura-tela .gal{gap:10px}
+body.site-cultura-tela .gal-item{border-radius:2px}
+body.site-cultura-tela .gal-item::after{opacity:.9;background:linear-gradient(180deg,transparent 58%,rgba(42,21,27,.68))}
+body.site-cultura-tela .gal-item:hover::after{opacity:1}
+body.site-cultura-tela .gal-cap{opacity:1;transform:none;left:14px;right:12px;bottom:12px;font-size:10.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase}
+body.site-cultura-tela .gal-cap i{width:28px;height:28px;border-radius:2px;background:rgba(42,21,27,.35)}
+
+/* отзывы — «гостевая книга» на пудровой полосе */
+body.site-cultura-tela .reviews-section{background:var(--blush)}
+body.site-cultura-tela .review{border-radius:2px;border:1.5px solid var(--ink);background:#FFFAF8;box-shadow:5px 5px 0 var(--accent-soft)}
+body.site-cultura-tela .review:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--accent-soft)}
+body.site-cultura-tela .review p{font-family:var(--font-display);font-size:20px;line-height:1.42}
+body.site-cultura-tela .rail-btn{border-radius:2px;border:1.5px solid var(--ink);background:#fff}
+body.site-cultura-tela .rail-btn:hover{background:var(--ink);color:#FBF2EF;border-color:var(--ink)}
+body.site-cultura-tela .rail-dot{border-radius:2px}
+
+/* FAQ */
+body.site-cultura-tela .acc{border-top:1.5px solid var(--ink)}
+body.site-cultura-tela .acc-item{border-bottom:1px solid var(--ink)}
+body.site-cultura-tela .acc-q{font-family:var(--font-display);font-size:clamp(1.2rem,1.7vw,1.5rem);font-weight:400}
+body.site-cultura-tela .acc-q:hover{padding-left:6px}
+body.site-cultura-tela .acc-ico{border-radius:2px;border:1px solid var(--ink)}
+body.site-cultura-tela .faq-aside-note{border-radius:2px;border:1.5px solid var(--ink);background:#FFFAF8;box-shadow:5px 5px 0 var(--accent-soft)}
+
+/* запись */
+body.site-cultura-tela .form-card{border-radius:2px;border:1.5px solid var(--ink);background:#FFFAF8;box-shadow:8px 8px 0 var(--accent-soft);-webkit-backdrop-filter:none;backdrop-filter:none}
+body.site-cultura-tela .input{border-radius:2px;border:1px solid var(--line-strong);background:#fff}
+body.site-cultura-tela .input:focus{border-color:var(--ink);box-shadow:0 0 0 3px var(--accent-soft)}
+body.site-cultura-tela .field label{letter-spacing:.18em;color:var(--ink)}
+body.site-cultura-tela .chip{border-radius:2px;border-color:var(--line-strong)}
+body.site-cultura-tela .chip:has(input:checked){background:var(--ink);border-color:var(--ink);color:#FBF2EF}
+body.site-cultura-tela .c-row{border-bottom:1px solid var(--line-strong)}
+
+/* подвал */
+body.site-cultura-tela .site-footer{border-radius:0;background:#241318}
+body.site-cultura-tela .foot-mark{font-family:var(--font-display);font-weight:400;letter-spacing:0;-webkit-text-stroke:1px rgba(246,228,225,.3)}
+body.site-cultura-tela .foot-soc a{border-radius:2px}
+
+@media (max-width:640px){
+  body.site-cultura-tela .hero--bold .hv-main{box-shadow:8px 8px 0 0 var(--accent-soft),8px 8px 0 2px var(--ink)}
+  body.site-cultura-tela .form-card,
+  body.site-cultura-tela .faq-aside-note{box-shadow:5px 5px 0 var(--accent-soft)}
+  body.site-cultura-tela .marquee{padding:12px 0}
+}
